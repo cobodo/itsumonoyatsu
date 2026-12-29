@@ -33,4 +33,4 @@ portal:
   url: cobodo/portal
 mikutter-subparts-image:
   url: shibafu528/mikutter-subparts-image
-  branch: gtk3
+  commit: gtk3
