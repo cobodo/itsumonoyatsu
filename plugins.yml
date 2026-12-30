@@ -38,3 +38,5 @@ mikutter-subparts-image:
   commit: gtk3
 windows:
   url: cobodo/mikutter-windows
+bluesky:
+  url: cobodo/mikutter-bluesky
