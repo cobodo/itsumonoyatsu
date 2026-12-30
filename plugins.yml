@@ -31,6 +31,7 @@ double_header:
   type: gist
 portal:
   url: cobodo/portal
+  commit: gtk3
 mikutter-subparts-image:
   url: shibafu528/mikutter-subparts-image
   commit: gtk3
