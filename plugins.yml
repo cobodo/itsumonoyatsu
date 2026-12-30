@@ -34,3 +34,5 @@ portal:
 mikutter-subparts-image:
   url: shibafu528/mikutter-subparts-image
   commit: gtk3
+windows:
+  url: cobodo/mikutter-windows
