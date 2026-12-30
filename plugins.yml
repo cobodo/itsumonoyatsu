@@ -6,6 +6,7 @@ multiposter:
   url: cobodo/mikutter-multiposter
 sub_parts_client:
   url: cobodo/mikutter-sub-parts-client
+  commit: gtk3
 twemoji:
   url: cobodo/mikutter-twemoji
 open_your_url:
